@@ -1,0 +1,161 @@
+/* Importa a fonte Open Sans do Google Fonts para usar no site */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* Importa a fonte Audiowide do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+/* Seletor universal: aplica em TODOS os elementos da página */
+*{
+    margin: 0; /* Remove a margem padrão de todos os elementos */
+    padding: 0; /* Remove o espaçamento interno padrão de todos os elementos */
+    box-sizing: border-box; /* Faz width e height incluírem padding e border no cálculo */
+    
+}
+
+/*####### MENU SUPERIOR ########*/
+
+/* Aplica estilo ao corpo inteiro da página */
+body{
+    font-family: 'Open Sans', sans-serif; /* Define Open Sans como fonte principal do site */
+}
+
+/* Estiliza o header */
+header{
+    position: sticky; /* Faz o header "grudar" no topo quando rolar a página */
+    top: 0; /* Define que ele ficará colado no topo */
+    z-index: 1000; /* Garante que o header fique por cima de outros elementos */
+}
+
+/* Estiliza o nav com id menu-h */
+#menu-h{
+    font-family: 'Open Sans', sans-serif; /* Define a fonte do menu */
+    display: flex; /* Coloca os elementos filhos lado a lado */
+    align-items: center; /* Alinha verticalmente os itens no centro */
+    background-color: rgb(26, 0, 121); /* Define a cor de fundo azul escuro */
+    width: 100%; /* Faz o menu ocupar toda a largura da tela */
+}
+
+/* Caixa da logo */
+.logo{
+    width: 180px; /* Define a largura da área da logo */
+    margin-left: 50px; /* Dá um espaço da logo até a borda esquerda */
+    padding: 10px; /* Cria espaço interno ao redor da logo */
+    overflow: hidden; /* Esconde qualquer parte da imagem que ultrapassar a caixa */
+}
+
+/* Imagem dentro da logo */
+.logo img{
+    width: 100%; /* Faz a imagem ocupar 100% da largura da caixa .logo */
+    display: block; /* Remove espaços estranhos que imagens inline podem ter */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Anima suavemente escala e sombra */
+    will-change: transform; /* Avisa ao navegador que transform será animado, melhorando desempenho */
+}
+
+/* Efeito quando o mouse passa sobre a imagem da logo */
+.logo img:hover{
+    box-shadow: 0px 4px 10px rgba(59, 170, 243, 0.616); /* Cria sombra azul abaixo da imagem */
+    transform: scale(1.03); /* Aumenta a imagem levemente */
+    cursor: pointer; /* Troca o cursor para a mãozinha */
+}
+
+/* Lista do menu */
+#menu-h ul{
+    list-style: none; /* Remove as bolinhas da lista */
+    padding: 5px; /* Dá um pequeno espaço interno */
+    display: flex; /* Coloca os itens da lista em linha */
+    justify-content: flex-end; /* Alinha os itens para o fim da linha */
+    padding-right: 150px; /* Dá um espaço à direita do menu */
+    gap: 30px; /* Cria distância entre os itens do menu */
+    margin-left: auto; /* Empurra a lista para a direita dentro do flex */
+}
+
+/* Itens da lista */
+#menu-h ul li{
+    padding: 0; /* Remove qualquer padding extra do item da lista */
+}
+
+/* Links do menu */
+#menu-h ul li a{
+    display: inline-block; /* Permite definir padding e hover melhor no link */
+    color: aliceblue; /* Define a cor do texto do link */
+    padding: 30px; /* Cria área clicável maior em volta do texto */
+    text-decoration: none; /* Remove o sublinhado padrão do link */
+    transition: 1s; /* Faz a animação do hover acontecer suavemente em 1 segundo */
+    font-size: 18px; /* Define o tamanho da fonte do menu */
+     
+}
+
+/* Efeito quando o mouse passa em cima dos links do menu */
+#menu-h ul li a:hover{
+    background-color: rgba(11, 1, 66, 0.788); /* Muda o fundo do link no hover */
+    box-shadow: 0px 4px 10px rgba(59, 170, 243, 0.616); /* Adiciona sombra azul */
+    border-radius: 50px; /* Deixa os cantos bem arredondados */
+    color: rgb(248, 230, 230); /* Muda um pouco a cor do texto */
+}
+
+/*######### MAIN ######## */
+
+/* Card principal da seção my */
+.my{
+    background-color: rgba(10, 1, 65, 0.027); /* Fundo bem suave e quase transparente */
+    display: flex; /* Ativa flexbox */
+    flex-direction: column; /* Coloca os elementos um embaixo do outro */
+    align-items: center; /* Centraliza os itens horizontalmente */
+    text-align: center; /* Centraliza o texto */
+    padding-top: 120px 20px; /* ESTA LINHA ESTÁ ERRADA: padding-top aceita só 1 valor */
+    border-radius: 20px; /* Arredonda os cantos da caixa */
+    width: 600px; /* Define a largura do card */
+    margin: 80px auto; /* Dá espaço em cima/baixo e centraliza horizontalmente */
+    padding: 50px; /* Cria espaço interno entre borda e conteúdo */
+    box-shadow: 0px 0px 80px rgba(0, 11, 56, 0.336); /* Cria uma sombra espalhada em volta do card */
+    transition: 1s; /* Faz mudanças visuais acontecerem com animação suave */
+
+}
+
+/* Efeito quando o mouse passa sobre o card */
+.my:hover{
+    box-shadow: 0px 0px 20px rgb(2, 155, 160); /* Troca a sombra por um brilho azul mais forte */
+    cursor: pointer; /* Mostra a mãozinha ao passar o mouse */
+}
+
+/* Imagem dentro do card */
+.my img{
+    width: 500px; /* Define a largura da imagem */
+    border-radius: 30px; /* Arredonda as bordas da imagem */
+    transition: 1.5s; /* Faz a animação da imagem acontecer suavemente */
+}
+
+/* Efeito quando o mouse passa na imagem do card */
+.my img:hover{
+    box-shadow: 0px 4px 10px rgba(1, 46, 77, 0.733); /* Adiciona sombra escura azulada na imagem */
+    
+}
+
+/* Título dentro do card */
+.my h1{
+    margin-top: 20px; /* Cria espaço acima do título */
+    font-size: 32px; /* Define o tamanho da fonte do nome */
+}
+
+/* Parágrafo dentro do card */
+.my p{
+    font-size: 18px; /* Define o tamanho da fonte do texto */
+    color: #555; /* Define uma cor cinza escura */
+}
+.btn-whats{
+    
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #25D366;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-whats:hover{
+    background-color: #0d9744de;
+    transform: scale(1.05);
+    box-shadow:  0px 0px 20px rgba(1, 78, 36, 0.719);
+}
