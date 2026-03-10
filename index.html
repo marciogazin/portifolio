@@ -3,26 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Primeira pagina</title>
+    <title>Marcio Cabrera</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="shortcut icon" href="img/computador-portatil.png" type="image/x-icon">
 </head>
 <body>
+    <!-- Botão para abrir e fechar o menu -->
+    <button id="botao">☰</button>
 
 <header>
     <nav id="menu-h">
-
         <div class="logo">
-            <a href="index.html"><img src="img/logo-lateral.png" alt="logo do marcio"></a>
+            <a href="index.html">
+                <img src="img/logo-lateral.png" alt="logo do marcio">
+            </a>
         </div>
+
         <ul>
-            <li><a href="pages/sobre.html">Sobre</a></li>
-            <li><a href="pages/contatos.html">Contatos</a></li>
-            <li><a href="pages/projetos.html">Projetos</a></li>
+            <li><a href="pages/sobre.html"><span>Sobre</span></a></li>
+            <li><a href="pages/contatos.html"><span>Contatos</span></a></li>
+            <li><a href="pages/projetos.html"><span>Projetos</span></a></li>
         </ul>
     </nav>
 </header>
-<main>
+<main id="conteudo">
     <section class="my">
         <img src="img/marcio.JPG" alt="foto do marcio na empresa onde trabaha">
         <h1>Marcio Cabrera</h1>
@@ -31,5 +35,8 @@
     </section>
 </main>
 
+
+
+<script src="JS/menu.js"></script>
 </body>
 </html>
