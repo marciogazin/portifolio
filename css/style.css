@@ -21,7 +21,8 @@ body{
 
 /* Estiliza o header */
 header{
-    position: sticky; /* Faz o header "grudar" no topo quando rolar a página */
+    position: fixed; /* Faz o header "grudar" no topo quando rolar a página */
+    left: 0;
     top: 0; /* Define que ele ficará colado no topo */
     z-index: 1000; /* Garante que o header fique por cima de outros elementos */
 }
@@ -30,43 +31,52 @@ header{
 #menu-h{
     font-family: 'Open Sans', sans-serif; /* Define a fonte do menu */
     display: flex; /* Coloca os elementos filhos lado a lado */
-    align-items: center; /* Alinha verticalmente os itens no centro */
+    flex-direction: column; /* centraliza horizontalmente */
+    align-items: flex-start; /* Alinha verticalmente os itens no centro */
     background-color: rgb(26, 0, 121); /* Define a cor de fundo azul escuro */
-    width: 100%; /* Faz o menu ocupar toda a largura da tela */
+    width: 200px; /* Faz o menu ocupar toda a largura da tela */
+    height: 100vh;
+    box-shadow: 0px 10px 15px rgb(0, 2, 37);
 }
 
 /* Caixa da logo */
 .logo{
-    width: 180px; /* Define a largura da área da logo */
-    margin-left: 50px; /* Dá um espaço da logo até a borda esquerda */
-    padding: 10px; /* Cria espaço interno ao redor da logo */
-    overflow: hidden; /* Esconde qualquer parte da imagem que ultrapassar a caixa */
+    width: 190px; /* Define a largura da área da logo */
+    margin-left: 5px; /* Dá um espaço da logo até a borda esquerda */
+    padding: 0px; /* Cria espaço interno ao redor da logo */
+    overflow: visible; /* Esconde qualquer parte da imagem que ultrapassar a caixa */
+    margin-top: 80px;
+    margin-right: 100px;
 }
 
 /* Imagem dentro da logo */
 .logo img{
     width: 100%; /* Faz a imagem ocupar 100% da largura da caixa .logo */
     display: block; /* Remove espaços estranhos que imagens inline podem ter */
-    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Anima suavemente escala e sombra */
+    transition: transform 2.8s ease, box-shadow 0.3s ease; /* Anima suavemente escala e sombra */
+    transform: translateZ(0); 
     will-change: transform; /* Avisa ao navegador que transform será animado, melhorando desempenho */
+    padding-left: 0;
 }
 
 /* Efeito quando o mouse passa sobre a imagem da logo */
 .logo img:hover{
-    box-shadow: 0px 4px 10px rgba(59, 170, 243, 0.616); /* Cria sombra azul abaixo da imagem */
-    transform: scale(1.03); /* Aumenta a imagem levemente */
+    /*box-shadow: 0px 0px 10px rgb(0, 11, 19); /* Cria sombra azul abaixo da imagem */
+    filter: drop-shadow(0px 10px 15px rgba(108, 132, 238, 0.63));
+    transform: scale(1.30); /* Aumenta a imagem levemente */
     cursor: pointer; /* Troca o cursor para a mãozinha */
 }
 
 /* Lista do menu */
 #menu-h ul{
     list-style: none; /* Remove as bolinhas da lista */
-    padding: 5px; /* Dá um pequeno espaço interno */
+    padding: 0; /* Dá um pequeno espaço interno */
     display: flex; /* Coloca os itens da lista em linha */
-    justify-content: flex-end; /* Alinha os itens para o fim da linha */
-    padding-right: 150px; /* Dá um espaço à direita do menu */
-    gap: 30px; /* Cria distância entre os itens do menu */
-    margin-left: auto; /* Empurra a lista para a direita dentro do flex */
+    flex-direction: column; /* menu em coluna */
+    padding-right: 5px; /* Dá um espaço à direita do menu */
+    gap: 20px; /* Cria distância entre os itens do menu */
+    margin-top: 100px; /* Empurra a lista para a direita dentro do flex */
+
 }
 
 /* Itens da lista */
@@ -82,6 +92,7 @@ header{
     text-decoration: none; /* Remove o sublinhado padrão do link */
     transition: 1s; /* Faz a animação do hover acontecer suavemente em 1 segundo */
     font-size: 18px; /* Define o tamanho da fonte do menu */
+    margin-left: 40px;
      
 }
 
@@ -94,6 +105,10 @@ header{
 }
 
 /*######### MAIN ######## */
+
+main{
+    margin-left: 250px; /* mesma largura do menu */
+}
 
 /* Card principal da seção my */
 .my{
@@ -119,7 +134,7 @@ header{
 }
 
 /* Imagem dentro do card */
-.my img{
+.my img{    
     width: 500px; /* Define a largura da imagem */
     border-radius: 30px; /* Arredonda as bordas da imagem */
     transition: 1.5s; /* Faz a animação da imagem acontecer suavemente */
